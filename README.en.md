@@ -31,7 +31,7 @@ This build has not been notarized by Apple yet, so macOS may show a warning the 
 
 ## Macs checked so far
 
-The app has been checked on a 13-inch M1 MacBook Pro and a 13-inch M4 MacBook Air. Sensor availability and system permissions can vary between Mac models.
+The app has been checked on a 13-inch M1 MacBook Pro and a 13-inch M4 MacBook Air, MacBook Pro 14 M3 Pro. Sensor availability and system permissions can vary between Mac models.
 
 The available sensors vary by Mac. I have not been able to check every M1-M6 model, including Pro, Max and Ultra versions. I cannot promise that every sensor will appear on every Mac.
 
