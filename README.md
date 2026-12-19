@@ -2,7 +2,7 @@
 
 **Мониторинг и обслуживание Mac с Apple Silicon**
 
-[Скачать 0.9.9](https://github.com/Maximrank1/nodenix-monitor/releases/latest) | [English](README.en.md) | [Сообщить об ошибке](https://github.com/Maximrank1/nodenix-monitor/issues)
+[Скачать](https://github.com/Maximrank1/nodenix-monitor/releases/tag/v1.0) | [English](README.en.md) | [Сообщить об ошибке](https://github.com/Maximrank1/nodenix-monitor/issues)
 
 Я сделал Nodenix Monitor, потому что хотел видеть, что происходит с моим Mac, прямо из строки меню. Температуры, нагрузка, память, сеть - всё в одном месте. Потом добавил инструменты для очистки системы и удаления приложений. Программа бесплатная.
 
@@ -31,7 +31,7 @@
 
 ## На каких Mac проверял
 
-Приложение проверялось на MacBook Pro 13 дюймов с M1 и MacBook Air 13 дюймов с M4, MacBook Pro 14 M3 Pro. Поведение датчиков и отдельных системных разрешений может отличаться между моделями Mac.
+Приложение проверялось на MacBook Pro 13 дюймов с M1 и MacBook Air 13 дюймов с M4, MacBook Pro 14 M3 Pro и MacBook Pro 14 M5 Pro. Поведение датчиков и отдельных системных разрешений может отличаться между моделями Mac.
 
 На разных Mac набор датчиков отличается. Проверить все модели с M1-M6, включая Pro, Max и Ultra, пока не получилось. Поэтому не буду обещать, что каждый датчик появится на любом Mac.
 
