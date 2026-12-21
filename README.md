@@ -2,7 +2,7 @@
 
 **Мониторинг и обслуживание Mac с Apple Silicon**
 
-[Скачать](https://github.com/Maximrank1/nodenix-monitor/releases/tag/v1.0) | [English](README.en.md) | [Сообщить об ошибке](https://github.com/Maximrank1/nodenix-monitor/issues)
+[Скачать](https://github.com/Maximrank1/nodenix-monitor/releases/latest) | [English](README.en.md) | [Сообщить об ошибке](https://github.com/Maximrank1/nodenix-monitor/issues)
 
 Я сделал Nodenix Monitor, потому что хотел видеть, что происходит с моим Mac, прямо из строки меню. Температуры, нагрузка, память, сеть - всё в одном месте. Потом добавил инструменты для очистки системы и удаления приложений. Программа бесплатная.
 
